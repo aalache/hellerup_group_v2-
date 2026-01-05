@@ -2,7 +2,7 @@
 {
     "nav": {
       "about": {
-        "link": "À propos de nous",
+        "link": "Qui sommes-nous",
         "subLinks": []
       },
       "brands": {
@@ -93,8 +93,8 @@
     "brands": {
       "cosmetics": "cosmétiques",
       "fashion": "mode",
-      "food__baverage": "alimentation & boissons",
-      "perfume": "parfums"
+      "food__baverage": "Agro-alimentaire",
+      "perfume": "Parfumerie"
     },
   
     "career": [

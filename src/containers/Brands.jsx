@@ -23,7 +23,7 @@ const Brands = ({brandActive}) => {
   return (
     <section id='brands' className="min-w-screen h-screen snap-start  bg-white ">
         <div className="w-full max-w-7xl  mx-auto px-1 py-15 sm:px-5 md:pt-24 space-y-8">
-            <h2 className="font-semibold text-5xl md:text-7xl overflow-hidden py-2 capitalize ">{t(`headers.brands`)}</h2>
+            <h2 className="font-semibold text-5xl md:text-7xl overflow-hidden py-3 capitalize ">{t(`brands.${activeBrand}`)}</h2>
 
             {/* switch buttons */}
             {/* <div className='hidden sm:flex items-center justify-center gap-1 sm:gap-2 md:gap-5'>

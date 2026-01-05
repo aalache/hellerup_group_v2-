@@ -23,7 +23,7 @@ const HugManagement = ({categoryActive}) => {
     <section id="managements" className="min-w-screen h-full snap-start  bg-white">
       <div className="max-w-7xl py-18 px-2 sm:px-5 md:pt-24 mx-auto space-y-10">
         <div className="space-y-1">
-          <h2 className="capitalize text-4xl md:text-5xl pb-3 font-semibold overflow-hidden">{t('headers.management')}</h2>
+          <h2 className="capitalize text-4xl md:text-5xl pb-3 font-semibold overflow-hidden"> {t(`hugCategories.${activeCategory}`)}</h2>
           <h3 className="text-gray-700">THE LEADING TALENTS AGENCY</h3>
         </div>
 

@@ -8,7 +8,7 @@ const Contact = () => {
             <div className="max-w-7xl mx-auto space-y-7 ">
                 {/* logo */}
                 <div className=" h-[8vh] w-full overflow-hidden bg-linear-to-r from-black via-white to-black rounded-sm  flex items-center justify-center  ">
-                    <img src={images.logo} alt="logo" className=""  />
+                    {/* <img src={images.logo} alt="logo" className=""  /> */}
                 </div>
 
                 {/* info */}
